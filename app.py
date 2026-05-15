@@ -13,6 +13,8 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.multioutput import MultiOutputClassifier
 from sklearn.preprocessing import LabelEncoder
 
+import utils.transport
+import utils.session
 # 1. PAGE CONFIG & THEME-AWARE STYLING
 st.set_page_config(page_title="DIU Sleep Health Dashboard", page_icon="🌙", layout="wide")
 
